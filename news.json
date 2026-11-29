@@ -2,17 +2,16 @@
   "news": [
     {
       "title": "Welcome to StumbleHeaven",
-      "date": "29/11/2026",
-      "image": "",
+      "image": "https://cdn.discordapp.com/attachments/1546864978303131755/1575898911200124989/Background.png?ex=6b0d98bb&is=6b0c473b&hm=0c8e123ab4de63dc7add00e171b700d6b1cbdf0f7f45113317abc4d4e4804725&",
       "text": "Here you can view updates and events!"
     }
   ],
   "events": [
     {
-      "title": "Torneo Block Dash",
-      "date": "Sábado 18:00",
+      "title": "<#f00>[W] Tournament",
+      "date": "30/11/26",
       "image": "",
-      "text": "1v1 Legendary."
+      "text": "the event is hosted in the discord server."
     }
   ]
 }
