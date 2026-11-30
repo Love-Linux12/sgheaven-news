@@ -2,16 +2,7 @@
   "news": [
     {
       "title": "Welcome to StumbleHeaven",
-      "image": "https://cdn.discordapp.com/attachments/1546864978303131755/1575898911200124989/Background.png?ex=6b0d98bb&is=6b0c473b&hm=0c8e123ab4de63dc7add00e171b700d6b1cbdf0f7f45113317abc4d4e4804725&",
+      "image": "https://cdn.discordapp.com/attachments/1546864978303131755/1576966571375595691/SH_Winter_V.png?ex=6b0ed811&is=6b0d8691&hm=1fc5cba0d3972f44827e476538d91565d8e6f26dc8e1e4a68c9d8efd73295c9f&",
       "text": "Here you can view updates and events!"
     }
-  ],
-  "events": [
-    {
-      "title": "<#f00>[W] Tournament",
-      "date": "30/11/26",
-      "image": "",
-      "text": "the event is hosted in the discord server."
-    }
-  ]
-}
+  
