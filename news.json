@@ -1,8 +1,10 @@
 {
   "news": [
     {
-      "title": "Welcome to StumbleHeaven Winter Version!",
-      "image": "https://cdn.discordapp.com/attachments/1546864978303131755/1576966571375595691/SH_Winter_V.png?ex=6b0ed811&is=6b0d8691&hm=1fc5cba0d3972f44827e476538d91565d8e6f26dc8e1e4a68c9d8efd73295c9f&",
-      "text": "Here you can view updates and events!"
+      "title": "Winter Update!",
+      "date": "30/11/2026",
+      "image": "https://raw.githubusercontent.com/Love-Linux12/sgheaven-news/main/winter.png",
+      "text": "<color=blue>Its so cold here... Right?."
     }
-  
+  ]
+}
